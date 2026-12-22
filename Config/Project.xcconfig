@@ -1,0 +1,5 @@
+// To run on your own iPhone, set your team, and change APP_BUNDLE_ID if Apple says it's taken.
+// Everything else (the widget's ID, the App Group both sides share) follows from it.
+DEVELOPMENT_TEAM =
+APP_BUNDLE_ID = com.mysterygift.wiishoot
+APP_GROUP_ID = group.$(APP_BUNDLE_ID)
