@@ -1,0 +1,568 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0402FDED7959A980B563DC7C /* LogPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 662C0F21AE0ED53612B54C56 /* LogPanel.swift */; };
+		1766A99190F07E963955F075 /* FilmingLog.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF63F04B1E473C745FD75CD0 /* FilmingLog.swift */; };
+		30BFB8A625521E13F7331B52 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 6CA3B4BAC850443021A9E4FE /* Assets.xcassets */; };
+		37FD7A778BD6BA58CF6BDBA0 /* PracticePanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A960927296AF68190EF9063 /* PracticePanel.swift */; };
+		493F3B5169EF1DD31D899F29 /* LogPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 662C0F21AE0ED53612B54C56 /* LogPanel.swift */; };
+		4B4CE0E0A3F93D9E4A62A6F0 /* Day.swift in Sources */ = {isa = PBXBuildFile; fileRef = 799B2973357201CE244F4CE8 /* Day.swift */; };
+		4B699E527EC888F0BE293784 /* Look.swift in Sources */ = {isa = PBXBuildFile; fileRef = 915EDFB0223F547AF214EB7F /* Look.swift */; };
+		4E8D90C50EB82689C4672963 /* FilmingIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4559C54383767E1860CC1422 /* FilmingIntents.swift */; };
+		4F949C7B0563A37E43D6C1AB /* FilmingLog.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF63F04B1E473C745FD75CD0 /* FilmingLog.swift */; };
+		567D401BC3CDF1FC23401FD6 /* SampleLog.swift in Sources */ = {isa = PBXBuildFile; fileRef = E934EB5B60FC8873A61CEE86 /* SampleLog.swift */; };
+		6C087A269E4D34463AB824AD /* FilmingWidgets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 62242EC0BA57456EF03F1ABD /* FilmingWidgets.swift */; };
+		801758B7CF2717FA28F2A420 /* SampleLog.swift in Sources */ = {isa = PBXBuildFile; fileRef = E934EB5B60FC8873A61CEE86 /* SampleLog.swift */; };
+		8193DA6B15F2D174BA5D98DE /* Practice.swift in Sources */ = {isa = PBXBuildFile; fileRef = 976EDF5E735F7F889EF4D325 /* Practice.swift */; };
+		8DC4629CD50A045FD3EF1518 /* FilmingStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05F82B50EB6B390777683B0F /* FilmingStore.swift */; };
+		9CE7A1EC173604C5A36C0ED1 /* Practice.swift in Sources */ = {isa = PBXBuildFile; fileRef = 976EDF5E735F7F889EF4D325 /* Practice.swift */; };
+		A2F131B8BEDD809E696528DB /* YearPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D5A1A41D7FBD9E8DCBA7336 /* YearPanel.swift */; };
+		A3D096935F843EF15E68E60E /* YearPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D5A1A41D7FBD9E8DCBA7336 /* YearPanel.swift */; };
+		A6E94D5A4EB15CE32EE35856 /* FilmingStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05F82B50EB6B390777683B0F /* FilmingStore.swift */; };
+		B607A7F9E3345CC06E891297 /* Day.swift in Sources */ = {isa = PBXBuildFile; fileRef = 799B2973357201CE244F4CE8 /* Day.swift */; };
+		C91D7C94B93683F7D94D9541 /* Department.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA3F8323292C0B2F51F25FE3 /* Department.swift */; };
+		CD7ACF0E80E0F1EA2DB3F97C /* WiiShootWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 1D85CEB17FC714B3A993DB2C /* WiiShootWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		D09970D09A1DDF6AD0AD44E1 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11EF541359009B39BCA9060A /* HomeView.swift */; };
+		D57B356E463BEEDC36F315C0 /* Look.swift in Sources */ = {isa = PBXBuildFile; fileRef = 915EDFB0223F547AF214EB7F /* Look.swift */; };
+		E62A64425BAFE35C20151658 /* FilmingIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4559C54383767E1860CC1422 /* FilmingIntents.swift */; };
+		E8D405BC72A608FAEEB6B1B7 /* Department.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA3F8323292C0B2F51F25FE3 /* Department.swift */; };
+		EE77631556CC966B4244E1B1 /* WiiShootApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 033A91FF973A4162305605A7 /* WiiShootApp.swift */; };
+		EFD90E707F9D102B82A68024 /* PracticePanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A960927296AF68190EF9063 /* PracticePanel.swift */; };
+		F4484BCEAA0B0D7B772D9877 /* MonthEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = E712C122BB5578C30B8E6646 /* MonthEditor.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A95828E291EA32D3E504E488 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8B90E8DAED1BA1ADF5161B4E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9C83F1A4BE134CD2B957328D;
+			remoteInfo = WiiShootWidgets;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		C738DBF0C8A1710CF1B68546 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				CD7ACF0E80E0F1EA2DB3F97C /* WiiShootWidgets.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		033A91FF973A4162305605A7 /* WiiShootApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WiiShootApp.swift; sourceTree = "<group>"; };
+		056A9DDF8661BAAA2CA1EA92 /* WiiShoot.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WiiShoot.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		05F82B50EB6B390777683B0F /* FilmingStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = FilmingStore.swift; sourceTree = "<group>"; };
+		0D5A1A41D7FBD9E8DCBA7336 /* YearPanel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = YearPanel.swift; sourceTree = "<group>"; };
+		11EF541359009B39BCA9060A /* HomeView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		1D85CEB17FC714B3A993DB2C /* WiiShootWidgets.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = WiiShootWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		4559C54383767E1860CC1422 /* FilmingIntents.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = FilmingIntents.swift; sourceTree = "<group>"; };
+		5961EAFA4D7D5B159856BE1E /* Widgets.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = Widgets.entitlements; sourceTree = "<group>"; };
+		62242EC0BA57456EF03F1ABD /* FilmingWidgets.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = FilmingWidgets.swift; sourceTree = "<group>"; };
+		662C0F21AE0ED53612B54C56 /* LogPanel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LogPanel.swift; sourceTree = "<group>"; };
+		6A1256CE5C6FF4DCB7A4678E /* App.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = App.entitlements; sourceTree = "<group>"; };
+		6CA3B4BAC850443021A9E4FE /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		799B2973357201CE244F4CE8 /* Day.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Day.swift; sourceTree = "<group>"; };
+		83916EF1A705F7BD39CD9615 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		915EDFB0223F547AF214EB7F /* Look.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Look.swift; sourceTree = "<group>"; };
+		976EDF5E735F7F889EF4D325 /* Practice.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Practice.swift; sourceTree = "<group>"; };
+		9A960927296AF68190EF9063 /* PracticePanel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PracticePanel.swift; sourceTree = "<group>"; };
+		A49C0D8F9AB0BA362B135DE6 /* Project.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = Project.xcconfig; sourceTree = "<group>"; };
+		BC698A329D0D501167BB6770 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		BF63F04B1E473C745FD75CD0 /* FilmingLog.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = FilmingLog.swift; sourceTree = "<group>"; };
+		D80E0232B163C0BF328D178A /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		DA3F8323292C0B2F51F25FE3 /* Department.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Department.swift; sourceTree = "<group>"; };
+		E712C122BB5578C30B8E6646 /* MonthEditor.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MonthEditor.swift; sourceTree = "<group>"; };
+		E934EB5B60FC8873A61CEE86 /* SampleLog.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SampleLog.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		29BDB69C9A95D3477D934230 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DEFC6ED2916610263CDC204E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		14ECEA074554C94C404424AC /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				056A9DDF8661BAAA2CA1EA92 /* WiiShoot.app */,
+				1D85CEB17FC714B3A993DB2C /* WiiShootWidgets.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		1C67EA81772AD1FC85F2E7C1 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				662C0F21AE0ED53612B54C56 /* LogPanel.swift */,
+				915EDFB0223F547AF214EB7F /* Look.swift */,
+				9A960927296AF68190EF9063 /* PracticePanel.swift */,
+				0D5A1A41D7FBD9E8DCBA7336 /* YearPanel.swift */,
+			);
+			name = Views;
+			path = Views;
+			sourceTree = "<group>";
+		};
+		29A22D89A99A520EDCF89F47 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				A49C0D8F9AB0BA362B135DE6 /* Project.xcconfig */,
+			);
+			name = Config;
+			path = Config;
+			sourceTree = "<group>";
+		};
+		4702BB6E94AD0C8F994F82DB /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				86DAEAAD0A495D1AF49FD0A0 /* Core */,
+				4559C54383767E1860CC1422 /* FilmingIntents.swift */,
+				05F82B50EB6B390777683B0F /* FilmingStore.swift */,
+				1C67EA81772AD1FC85F2E7C1 /* Views */,
+			);
+			name = Shared;
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		86DAEAAD0A495D1AF49FD0A0 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				799B2973357201CE244F4CE8 /* Day.swift */,
+				DA3F8323292C0B2F51F25FE3 /* Department.swift */,
+				BF63F04B1E473C745FD75CD0 /* FilmingLog.swift */,
+				976EDF5E735F7F889EF4D325 /* Practice.swift */,
+				E934EB5B60FC8873A61CEE86 /* SampleLog.swift */,
+			);
+			name = Core;
+			path = Core;
+			sourceTree = "<group>";
+		};
+		96F366FAB7EC404709582742 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				6A1256CE5C6FF4DCB7A4678E /* App.entitlements */,
+				6CA3B4BAC850443021A9E4FE /* Assets.xcassets */,
+				11EF541359009B39BCA9060A /* HomeView.swift */,
+				83916EF1A705F7BD39CD9615 /* Info.plist */,
+				E712C122BB5578C30B8E6646 /* MonthEditor.swift */,
+				033A91FF973A4162305605A7 /* WiiShootApp.swift */,
+			);
+			name = App;
+			path = App;
+			sourceTree = "<group>";
+		};
+		AF4A209998EF46F3FE18CA2A = {
+			isa = PBXGroup;
+			children = (
+				14ECEA074554C94C404424AC /* Products */,
+				29A22D89A99A520EDCF89F47 /* Config */,
+				96F366FAB7EC404709582742 /* App */,
+				D92B927B7684F9259874744D /* Widgets */,
+				4702BB6E94AD0C8F994F82DB /* Shared */,
+			);
+			sourceTree = "<group>";
+		};
+		D92B927B7684F9259874744D /* Widgets */ = {
+			isa = PBXGroup;
+			children = (
+				62242EC0BA57456EF03F1ABD /* FilmingWidgets.swift */,
+				BC698A329D0D501167BB6770 /* Info.plist */,
+				5961EAFA4D7D5B159856BE1E /* Widgets.entitlements */,
+			);
+			name = Widgets;
+			path = Widgets;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4E0914575A154FC0597CF51B /* WiiShoot */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 28421803F604B68458EF383D /* Build configuration list for PBXNativeTarget "WiiShoot" */;
+			buildPhases = (
+				F26448CD21CA499EA4C310CA /* Sources */,
+				DEFC6ED2916610263CDC204E /* Frameworks */,
+				CF4B2E97FEE9C9BB88CF3005 /* Resources */,
+				C738DBF0C8A1710CF1B68546 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				38F590EB48CED562E67D481A /* PBXTargetDependency */,
+			);
+			name = WiiShoot;
+			productName = WiiShoot;
+			productReference = 056A9DDF8661BAAA2CA1EA92 /* WiiShoot.app */;
+			productType = "com.apple.product-type.application";
+		};
+		9C83F1A4BE134CD2B957328D /* WiiShootWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D001E38CFFB8F74408F958B6 /* Build configuration list for PBXNativeTarget "WiiShootWidgets" */;
+			buildPhases = (
+				63E1381FDDB2F697EEEECDEA /* Sources */,
+				29BDB69C9A95D3477D934230 /* Frameworks */,
+				DC18AAD942877A101D7E8E71 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = WiiShootWidgets;
+			productName = WiiShootWidgets;
+			productReference = 1D85CEB17FC714B3A993DB2C /* WiiShootWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		8B90E8DAED1BA1ADF5161B4E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 34F7F31B28BF4D5F1BCF4D2C /* Build configuration list for PBXProject "WiiShoot" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AF4A209998EF46F3FE18CA2A;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 100;
+			productRefGroup = 14ECEA074554C94C404424AC /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4E0914575A154FC0597CF51B /* WiiShoot */,
+				9C83F1A4BE134CD2B957328D /* WiiShootWidgets */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		CF4B2E97FEE9C9BB88CF3005 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				30BFB8A625521E13F7331B52 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DC18AAD942877A101D7E8E71 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		63E1381FDDB2F697EEEECDEA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6C087A269E4D34463AB824AD /* FilmingWidgets.swift in Sources */,
+				B607A7F9E3345CC06E891297 /* Day.swift in Sources */,
+				E8D405BC72A608FAEEB6B1B7 /* Department.swift in Sources */,
+				4F949C7B0563A37E43D6C1AB /* FilmingLog.swift in Sources */,
+				9CE7A1EC173604C5A36C0ED1 /* Practice.swift in Sources */,
+				801758B7CF2717FA28F2A420 /* SampleLog.swift in Sources */,
+				4E8D90C50EB82689C4672963 /* FilmingIntents.swift in Sources */,
+				A6E94D5A4EB15CE32EE35856 /* FilmingStore.swift in Sources */,
+				0402FDED7959A980B563DC7C /* LogPanel.swift in Sources */,
+				4B699E527EC888F0BE293784 /* Look.swift in Sources */,
+				37FD7A778BD6BA58CF6BDBA0 /* PracticePanel.swift in Sources */,
+				A3D096935F843EF15E68E60E /* YearPanel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F26448CD21CA499EA4C310CA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D09970D09A1DDF6AD0AD44E1 /* HomeView.swift in Sources */,
+				F4484BCEAA0B0D7B772D9877 /* MonthEditor.swift in Sources */,
+				EE77631556CC966B4244E1B1 /* WiiShootApp.swift in Sources */,
+				4B4CE0E0A3F93D9E4A62A6F0 /* Day.swift in Sources */,
+				C91D7C94B93683F7D94D9541 /* Department.swift in Sources */,
+				1766A99190F07E963955F075 /* FilmingLog.swift in Sources */,
+				8193DA6B15F2D174BA5D98DE /* Practice.swift in Sources */,
+				567D401BC3CDF1FC23401FD6 /* SampleLog.swift in Sources */,
+				E62A64425BAFE35C20151658 /* FilmingIntents.swift in Sources */,
+				8DC4629CD50A045FD3EF1518 /* FilmingStore.swift in Sources */,
+				493F3B5169EF1DD31D899F29 /* LogPanel.swift in Sources */,
+				D57B356E463BEEDC36F315C0 /* Look.swift in Sources */,
+				EFD90E707F9D102B82A68024 /* PracticePanel.swift in Sources */,
+				A2F131B8BEDD809E696528DB /* YearPanel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		38F590EB48CED562E67D481A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = WiiShootWidgets;
+			target = 9C83F1A4BE134CD2B957328D /* WiiShootWidgets */;
+			targetProxy = A95828E291EA32D3E504E488 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		37F3BC9ECE7A736487FF4499 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/App.entitlements;
+				INFOPLIST_FILE = App/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Filming;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		4515FA9741E48028D03AA777 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Widgets/Widgets.entitlements;
+				INFOPLIST_FILE = Widgets/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Filming;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID).widgets";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		4972225AB84948ADF8928BD6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/App.entitlements;
+				INFOPLIST_FILE = App/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Filming;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		6E80AFC07A0B1A4B2B2E9699 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A49C0D8F9AB0BA362B135DE6 /* Project.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		75B7CB9696EF3F1F42C3DA92 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A49C0D8F9AB0BA362B135DE6 /* Project.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		BDC518ACC4B2F4FAA2F8527C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Widgets/Widgets.entitlements;
+				INFOPLIST_FILE = Widgets/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Filming;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID).widgets";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		28421803F604B68458EF383D /* Build configuration list for PBXNativeTarget "WiiShoot" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				37F3BC9ECE7A736487FF4499 /* Release */,
+				4972225AB84948ADF8928BD6 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		34F7F31B28BF4D5F1BCF4D2C /* Build configuration list for PBXProject "WiiShoot" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6E80AFC07A0B1A4B2B2E9699 /* Debug */,
+				75B7CB9696EF3F1F42C3DA92 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D001E38CFFB8F74408F958B6 /* Build configuration list for PBXNativeTarget "WiiShootWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4515FA9741E48028D03AA777 /* Release */,
+				BDC518ACC4B2F4FAA2F8527C /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 8B90E8DAED1BA1ADF5161B4E /* Project object */;
+}
