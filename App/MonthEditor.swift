@@ -28,14 +28,13 @@ struct MonthEditor: View {
             ScrollView {
                 VStack(spacing: 22) {
                     LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 6), count: 7), spacing: 6) {
-                        ForEach(0..<7, id: \.self) { offset in
-                            Text(calendar.veryShortWeekdaySymbols[(calendar.firstWeekday - 1 + offset) % 7])
+                        // Every item in a lazy grid needs its own ID, so these count from 100 and the blanks from below 1.
+                        ForEach(100..<107, id: \.self) { column in
+                            Text(calendar.veryShortWeekdaySymbols[(calendar.firstWeekday - 1 + column - 100) % 7])
                                 .font(.rounded(13)).foregroundStyle(Color.inkSoft)
                                 .accessibilityHidden(true)
                         }
-                        ForEach(0..<calendar.leadingBlanks(year: id.year, month: id.month), id: \.self) { blank in
-                            Color.clear.id("blank\(blank)")
-                        }
+                        ForEach(-calendar.leadingBlanks(year: id.year, month: id.month)..<0, id: \.self) { _ in Color.clear }
                         ForEach(1...calendar.dayCount(year: id.year, month: id.month), id: \.self) { number in
                             cell(Day(year: id.year, month: id.month, day: number))
                         }

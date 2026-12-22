@@ -4,14 +4,22 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
 jobs:
-  build:
-    runs-on: macos-15
-    timeout-minutes: 30
+  core:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - name: Test the core logic
         run: swift test
+  build:
+    runs-on: macos-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
       - name: Build the app and widgets
         run: |
           set -o pipefail
@@ -20,7 +28,7 @@ jobs:
             | grep -E "(error|warning):|BUILD (SUCCEEDED|FAILED)"
       - name: Launch in the simulator
         run: |
-          id=$(xcrun simctl list devices available -j | jq -r '[.devices | to_entries[] | select(.key | contains("iOS")) | .value[] | select(.name | startswith("iPhone 16"))][0].udid')
+          id=$(xcrun simctl list devices available -j | jq -r '[.devices | to_entries[] | select(.key | contains("iOS")) | .value[] | select(.name | startswith("iPhone"))][0].udid')
           xcrun simctl bootstatus "$id" -b
           xcrun simctl install "$id" build/Build/Products/Debug-iphonesimulator/WiiShoot.app
           xcrun simctl launch "$id" com.mysterygift.wiishoot -sample
